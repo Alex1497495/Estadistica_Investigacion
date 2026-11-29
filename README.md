@@ -12,7 +12,7 @@ Curso de Doctorado en el semestre agosto 2026.
 ## Elementos de aprendizajes
 
 ## Objetivo del Repositorio
- Sirve para tener un control de los archivos o proyectos en la nube, facilitando 
+ :zap: Sirve para tener un control de los archivos o proyectos en la nube, facilitando 
  un respaldo seguro. 
  
 ## Contenido de Curso
