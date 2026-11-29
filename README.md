@@ -7,7 +7,7 @@ Curso de Doctorado en el semestre agosto 2026.
 + Aplicar los métodos estadisticos necesarios para el análisis de datos
  - Forestales
  - Ambientales
- -Laboratorio
+ - Laboratorio
 
 ## Elementos de aprendizajes
 
