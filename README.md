@@ -36,7 +36,7 @@ Curso de Doctorado en el semestre agosto 2026.
   
   :maple_leaf: *Septima Semana 15-09-2026 No hubo clase
   
-  :herb: *Octvava semana 22-09-2026 Prueba Anova y Tukey
+  :cactus: *Octvava semana 22-09-2026 Prueba Anova y Tukey
   
   :turtle: *Examen de la materia 27-Oct-2026
  
