@@ -12,7 +12,7 @@ Curso de Doctorado en el semestre agosto 2026.
 ## Elementos de aprendizajes
 A partir del programa RStudio se utiliza como herramienta para trabajar métodos
 estadisticos como la corerelacion de Pearson, regresion lineal, y analisis 
-de varianza (Anova y Tukey) 
+de varianza; Anova y Tukey
 
 ## Objetivo del Repositorio
  :zap: Sirve para tener un control de los archivos o proyectos en la nube, facilitando 
