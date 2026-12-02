@@ -1,7 +1,7 @@
 # Estadistica_Investigacion
 Curso de Doctorado en el semestre agosto 2026.
 
-##Introduccion
+## Introduccion
 RStudio es unprogrma que permite trabajar con el lenguaje de programación R para
 realizar análisis estadísticos y representar gráficamente los resultados. 
 
